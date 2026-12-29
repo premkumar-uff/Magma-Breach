@@ -21,3 +21,9 @@ Open `index.html` in any browser to play!
 ## Tips
 - Click any HUD tool badge or press 1/2/3 to swap tools quickly.
 - Freeze only the lava tiles you need in Sector 3 and Sector 4 to conserve Cryo charges.
+
+## Local Server
+Because the game uses ES modules, serve it locally:
+```bash
+python -m http.server 8000
+```
