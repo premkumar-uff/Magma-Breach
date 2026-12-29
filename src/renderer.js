@@ -44,7 +44,7 @@ export function renderGame(ctx, state, elapsed) {
         ctx.fillStyle = COLORS.lavaCore;
         ctx.fillRect(x + 10, y + 18 + Math.sin(elapsed * 5 + c) * 3, TILE_SIZE - 20, 6);
       } else if (ch === "B") {
-        ctx.fillStyle = "#0ea5e9";
+        ctx.fillStyle = "#0284c7";
         ctx.fillRect(x + 2, y + 2, TILE_SIZE - 4, TILE_SIZE - 4);
         ctx.strokeStyle = "#bae6fd";
         ctx.strokeRect(x + 4, y + 4, TILE_SIZE - 8, TILE_SIZE - 8);
