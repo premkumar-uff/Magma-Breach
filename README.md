@@ -17,3 +17,7 @@ A brand-new top-down 2D HTML5 Canvas / JavaScript emergency rescue game inspired
 - `M` — Mute / unmute audio
 
 Open `index.html` in any browser to play!
+
+## Tips
+- Click any HUD tool badge or press 1/2/3 to swap tools quickly.
+- Freeze only the lava tiles you need in Sector 3 and Sector 4 to conserve Cryo charges.
