@@ -344,3 +344,11 @@ btnMute.addEventListener("click", () => {
 
 lastTime = performance.now();
 requestAnimationFrame(frame);
+
+toolStats.forEach((el) => {
+  el.style.cursor = "pointer";
+  el.addEventListener("click", () => {
+    state.selectedTool = el.dataset.tool;
+    updateHUD();
+  });
+});
