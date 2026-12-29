@@ -31,3 +31,4 @@ export const COLORS = {
 };
 
 export const TOOL_RANGE_TILES = 1.9;
+export const FLARE_BONUS = 50;
