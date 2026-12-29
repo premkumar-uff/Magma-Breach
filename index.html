@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magma Breach — Cave Rescue</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="hud">
+      <div class="hud-group">
+        <span class="badge">RESCUE</span>
+        <h1>MAGMA BREACH</h1>
+      </div>
+      <div class="hud-stats">
+        <div class="stat">
+          <span class="label">SECTOR</span>
+          <span id="hud-level" class="value">1 / 4</span>
+        </div>
+        <div class="stat">
+          <span class="label">SAVED</span>
+          <span id="hud-rescued" class="value">0 / 1</span>
+        </div>
+        <div class="stat tool-stat" data-tool="cutter">
+          <span class="label">CUTTER [1]</span>
+          <span id="hud-cutter" class="value">3</span>
+        </div>
+        <div class="stat tool-stat" data-tool="cryo">
+          <span class="label">CRYO [2]</span>
+          <span id="hud-cryo" class="value">2</span>
+        </div>
+        <div class="stat tool-stat" data-tool="flare">
+          <span class="label">FLARE [3]</span>
+          <span id="hud-flare" class="value">2</span>
+        </div>
+        <div class="stat">
+          <span class="label">SCORE</span>
+          <span id="hud-score" class="value">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">O2 TIME</span>
+          <span id="hud-time" class="value">60.0s</span>
+        </div>
+      </div>
+      <div class="hud-actions">
+        <button id="btn-mute" title="Mute / Unmute (M)">🔊</button>
+        <button id="btn-restart" title="Restart Sector (R)">↻ Restart</button>
+      </div>
+    </header>
+
+    <main id="stage-wrap">
+      <canvas id="game-canvas" width="960" height="576"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="modal">
+          <div class="modal-tag">VOLCANIC EMERGENCY</div>
+          <h2 id="modal-title">MAGMA BREACH</h2>
+          <p id="modal-desc">
+            Deploy your Plasma Cutter, Cryo-Bridge, and Pulse Flares to rescue trapped miners across collapsing volcanic caverns before oxygen runs out.
+          </p>
+          <div class="controls-hint">
+            <span><b>WASD / Arrows</b> Move</span>
+            <span><b>1 / 2 / 3</b> Select Tool</span>
+            <span><b>Space / Click</b> Use Tool</span>
+            <span><b>R</b> Restart</span>
+          </div>
+          <div id="level-select" class="level-select"></div>
+          <button id="btn-primary" class="btn-primary">START SECTOR 1</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="src/game.js"></script>
+</body>
+</html>
