@@ -27,3 +27,6 @@ Because the game uses ES modules, serve it locally:
 ```bash
 python -m http.server 8000
 ```
+
+---
+Built by **premkumar-uff**.
