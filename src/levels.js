@@ -8,7 +8,7 @@
 // 'P' = pressure plate switch
 // 'G' = blast gate (opens when switch is stepped on)
 
-export const LEVELS = [
+// 4 escalating volcanic rescue sectors`nexport const LEVELS = [
   {
     name: "Sector 1: Basalt Entry",
     timeLimit: 60,
