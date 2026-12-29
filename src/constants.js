@@ -29,3 +29,5 @@ export const COLORS = {
   player: "#f97316",
   flare: "#fef08a",
 };
+
+export const TOOL_RANGE_TILES = 1.9;
