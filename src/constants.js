@@ -34,3 +34,4 @@ export const TOOL_RANGE_TILES = 1.9;
 export const FLARE_BONUS = 50;
 export const RESCUE_BONUS = 250;
 export const SWITCH_BONUS = 150;
+export const ACTION_BONUS = 100;
