@@ -124,6 +124,7 @@ body {
   height: auto;
   cursor: crosshair;
   image-rendering: crisp-edges;
+  user-select: none;
 }
 
 .overlay {
