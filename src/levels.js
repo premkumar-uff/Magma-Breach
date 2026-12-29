@@ -90,3 +90,5 @@
     ],
   },
 ];
+
+// End of sector definitions
