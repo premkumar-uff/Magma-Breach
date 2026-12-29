@@ -128,6 +128,13 @@ export function renderGame(ctx, state, elapsed) {
   }
   ctx.globalAlpha = 1;
 
+  // Subtle screen vignette
+  const vig = ctx.createRadialGradient(CANVAS_WIDTH / 2, CANVAS_HEIGHT / 2, 260, CANVAS_WIDTH / 2, CANVAS_HEIGHT / 2, 620);
+  vig.addColorStop(0, "rgba(0,0,0,0)");
+  vig.addColorStop(1, "rgba(0,0,0,0.38)");
+  ctx.fillStyle = vig;
+  ctx.fillRect(0, 0, CANVAS_WIDTH, CANVAS_HEIGHT);
+
   // Floating feedback text
   ctx.font = "bold 13px Segoe UI, sans-serif";
   ctx.textAlign = "center";
