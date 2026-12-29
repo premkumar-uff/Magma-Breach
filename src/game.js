@@ -352,3 +352,5 @@ toolStats.forEach((el) => {
     updateHUD();
   });
 });
+
+window.MagmaBreach = { getMode: () => mode, getScore: () => score, getSector: () => levelIndex + 1 };
