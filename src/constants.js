@@ -5,7 +5,7 @@ export const GRID_COLS = 20;
 export const GRID_ROWS = 12;
 
 export const PLAYER_SPEED = 225;
-export const PLAYER_RADIUS = 14;
+export const PLAYER_RADIUS = 14; // Collision circle radius in px
 
 export const TOOLS = {
   CUTTER: "cutter",
