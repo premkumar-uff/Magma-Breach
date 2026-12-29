@@ -108,7 +108,8 @@ function updateHUD() {
   hudCryo.textContent = state.tools.cryo;
   hudFlare.textContent = state.tools.flare;
   hudScore.textContent = score;
-  hudTime.textContent = `${Math.max(0, state.timeLeft).toFixed(1)}s`;
+  hudTime.textContent = ${Math.max(0, state.timeLeft).toFixed(1)}s;
+  hudTime.style.color = state.timeLeft <= 15 ? "#f87171" : "#f8fafc";
   toolStats.forEach((el) => {
     el.classList.toggle("active", el.dataset.tool === state.selectedTool);
   });
